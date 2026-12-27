@@ -1,1 +1,28 @@
-<footer class="site-footer"><div class="footer-grid"><div><img class="footer-logo" src="{{ '/assets/images/calmdil-logo-white.svg' | relative_url }}" alt="CalmDil"><p>A calm mind. A peaceful heart.</p><p>Compassionate mental healthcare begins with a conversation.</p></div><div><h2>Explore</h2><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ '/consultation/' | relative_url }}">Consultation</a><a href="{{ '/faq/' | relative_url }}">FAQs</a><a href="{{ '/contact/' | relative_url }}">Contact</a></div><div><h2>Contact</h2><a href="tel:{{ site.phone_tel }}">{{ site.phone_display }}</a><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="{{ site.instagram_url }}">Instagram · @{{ site.instagram_handle }}</a><span>{{ site.location }}</span></div><div><h2>Enquiries</h2><p>All appointment enquiries are handled through WhatsApp.</p><a class="footer-cta" href="https://wa.me/{{ site.whatsapp_number }}">Message CalmDil ↗</a></div></div><div class="footer-bottom">© {{ 'now' | date: "%Y" }} CalmDil. All rights reserved. <span><a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="{{ '/disclaimer/' | relative_url }}">Medical disclaimer</a></span></div><p class="footer-note">This website is for general information and appointment enquiries only. It is not an emergency service or a substitute for individual medical assessment.</p></footer>
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div><img class="footer-logo" src="{{ '/assets/images/calmdil-logo-white.svg' | relative_url }}" alt="CalmDil">
+            <p>A calm mind. A peaceful heart.</p>
+            <p>Compassionate mental healthcare begins with a conversation.</p>
+        </div>
+        <div>
+            <h2>Explore</h2><a href="{{ '/about/' | relative_url }}">About</a><a
+                href="{{ '/consultation/' | relative_url }}">Consultation</a><a
+                href="{{ '/faq/' | relative_url }}">FAQs</a><a href="{{ '/contact/' | relative_url }}">Contact</a>
+        </div>
+        <div>
+            <h2>Contact</h2><a href="tel:{{ site.phone_tel }}">{{ site.phone_display }}</a><a
+                href="mailto:{{ site.email }}">{{ site.email }}</a><a href="{{ site.instagram_url }}">Instagram · @{{
+                site.instagram_handle }}</a><span>{{ site.location }}</span>
+        </div>
+        <div>
+            <h2>Enquiries</h2>
+            <p>All appointment enquiries are handled through WhatsApp.</p><a class="footer-cta"
+                href="https://wa.me/{{ site.whatsapp_number }}">Message CalmDil ↗</a>
+        </div>
+    </div>
+    <div class="footer-bottom">© {{ 'now' | date: "%Y" }} CalmDil. All rights reserved. <span><a
+                href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a
+                href="{{ '/disclaimer/' | relative_url }}">Medical disclaimer</a></span></div>
+    <p class="footer-note">This website is for general information and appointment enquiries only. It is not an
+        emergency service or a substitute for individual medical assessment.</p>
+</footer>
