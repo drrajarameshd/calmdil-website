@@ -1,12 +1,22 @@
 ---
 layout: page
-title: "Privacy notice"
-description: "Basic privacy information for visitors to the CalmDil website."
+title: Privacy notice
+heading: Your privacy matters.
+intro: A basic notice for visitors to the CalmDil website.
 permalink: /privacy/
 ---
+This website is an informational website for CalmDil. This starter version does not include patient login, online booking, payment collection or forms for submitting medical records.
 
-This website is an informational website for CalmDil. It does not provide an online patient portal or collect medical records through website forms.
+## Contacting CalmDil
 
-If you contact CalmDil by phone, email, WhatsApp or social media, the information you choose to share will be handled through that service. Please avoid sending detailed medical records or other highly sensitive information until an appropriate, agreed channel has been established.
+If you contact CalmDil by phone, email, WhatsApp or social media, information you choose to share may be processed by the relevant communication provider. Please avoid sending detailed medical records or highly sensitive information until an appropriate channel and process have been agreed.
 
-This starter privacy notice should be reviewed and adapted to your actual consultation, record-keeping, data-protection and third-party service practices before publication.
+## Website analytics and cookies
+
+No analytics or advertising trackers are intentionally included in this starter website. Hosting providers and embedded third-party services may process technical information as part of delivering their services.
+
+## Updates
+
+This notice must be reviewed and updated to reflect actual clinic data collection, clinical records, retention, consent, security and third-party service practices before launch.
+
+For privacy enquiries, email [{{ site.email }}](mailto:{{ site.email }}).

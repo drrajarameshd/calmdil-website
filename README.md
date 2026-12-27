@@ -1,40 +1,41 @@
-# CalmDil Jekyll website
+# CalmDil — Complete Jekyll website
 
-A responsive starter website for **CalmDil** using Jekyll and GitHub Pages.
+A responsive, professional Jekyll website starter using CalmDil's teal, aqua, coral and white brand palette.
 
-## Included
-- Home, About, Consultation, Contact and Privacy pages
-- Responsive navigation and mobile layout
-- CalmDil-inspired teal, aqua and coral palette
-- Custom SVG logo, favicon, hero illustration and service/contact icons
-- Phone, WhatsApp, email and Instagram links
-- Basic SEO tags and sitemap plugin configuration
+## Pages
+Home · About · Psychiatric Tele Consultation · FAQs · Contact · Privacy · Medical Disclaimer · Custom 404.
 
-## Before publishing
-1. Review every page and replace or remove any service descriptions that do not match your actual clinical services.
-2. Add the clinician's name, qualifications, registration details, consultation fees, availability, and booking process as applicable.
-3. Review the privacy notice against your actual data handling and legal obligations. Do not claim that communications are secure unless your systems support that claim.
-4. Confirm the phone and WhatsApp number and the Instagram profile are correct.
-5. Consider adding a proper appointment booking system only after selecting and reviewing a suitable provider.
+**No booking page is included.** All appointment enquiries link to WhatsApp: +91 63098 58666.
+
+## Included folders
+- `_layouts/`, `_includes/`, `_sass/`
+- `assets/css/`, `assets/js/`
+- `assets/images/` and `assets/images/placeholders/`
+- `assets/icons/`
+- `assets/docs/` with image and launch checklists
+
+## Publish on GitHub Pages
+1. Extract this ZIP.
+2. Create a GitHub repository, e.g. `calmdil-website`.
+3. Upload the contents of this folder to the repository root (not the ZIP or outer folder).
+4. Go to **Settings → Pages**.
+5. Select **Deploy from a branch**, branch `main`, folder `/(root)`, then Save.
+6. Wait for the Pages deployment to complete.
+
+The included `CNAME` file is set to `calmdil.com`. Add `calmdil.com` in Settings → Pages → Custom domain, then configure DNS at your registrar using the current GitHub Pages instructions. Enable HTTPS once DNS is verified.
 
 ## Run locally
 Install Ruby and Bundler, then run:
-
 ```bash
 bundle install
 bundle exec jekyll serve
 ```
-
 Open `http://localhost:4000`.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository, for example `calmdil-website`.
-2. Upload all files in this folder to the repository root.
-3. In GitHub, open **Settings → Pages** and choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-4. Wait for the Pages build to complete.
+## Update images
+Read `assets/docs/IMAGE-GUIDE.md`. Replace sample assets with licensed/consented photos and keep the filenames or update the relevant image paths.
 
-## Connect calmdil.com
-In **Settings → Pages**, add `calmdil.com` as the custom domain and enable HTTPS when available. Configure the DNS records at your domain registrar according to the current GitHub Pages instructions. Commonly, the apex domain uses GitHub Pages A records and `www` uses a CNAME to your GitHub Pages hostname; use the exact values shown by GitHub for your repository.
+## Before launch
+Review `assets/docs/CONTENT-CHECKLIST.md`. Add verified clinician credentials, service scope, fees and policies. Review privacy and medical content against actual practice and applicable requirements.
 
-## Important
-This is a starter informational site, not a patient portal. It does not collect patient details or medical records. The site is not an emergency service. Review all clinical, privacy, accessibility and regulatory content before launch.
+This is an informational starter site, not a patient portal, booking system, emergency service or medical advice. No patient enquiry form or medical-record upload is included.

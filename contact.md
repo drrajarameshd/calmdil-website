@@ -1,39 +1,17 @@
 ---
 layout: page
-title: "Contact CalmDil"
-description: "Contact CalmDil in Hyderabad for psychiatric tele consultation enquiries."
+title: Contact
+heading: We're here to help you take the first step.
+intro: For consultation enquiries, availability and general information, contact CalmDil through the channels below.
 permalink: /contact/
 ---
+<div class="contact-grid"><div><img src="{{ '/assets/icons/whatsapp.svg' | relative_url }}" alt=""><h2>WhatsApp</h2><p>For appointment enquiries and consultation details.</p><a href="https://wa.me/{{ site.whatsapp_number }}">+91 63098 58666 ↗</a></div><div><img src="{{ '/assets/icons/phone.svg' | relative_url }}" alt=""><h2>Phone</h2><p>Call us for general enquiries.</p><a href="tel:{{ site.phone_tel }}">{{ site.phone_display }}</a></div><div><img src="{{ '/assets/icons/email.svg' | relative_url }}" alt=""><h2>Email</h2><p>Send a general enquiry by email.</p><a href="mailto:{{ site.email }}">{{ site.email }}</a></div><div><img src="{{ '/assets/icons/location.svg' | relative_url }}" alt=""><h2>Location</h2><p>Based in Hyderabad.</p><strong>Hyderabad, Telangana, India</strong></div></div>
+## Follow CalmDil
 
-<div class="contact-grid">
-  <div class="contact-card">
-    <img src="{{ '/assets/images/icon-phone.svg' | relative_url }}" alt="" class="contact-icon">
-    <h2>Call us</h2>
-    <p><a href="tel:{{ site.phone_tel }}">{{ site.phone_display }}</a></p>
-  </div>
-  <div class="contact-card">
-    <img src="{{ '/assets/images/icon-whatsapp.svg' | relative_url }}" alt="" class="contact-icon">
-    <h2>WhatsApp</h2>
-    <p><a href="https://wa.me/{{ site.whatsapp_number }}" target="_blank" rel="noopener">Message CalmDil</a></p>
-  </div>
-  <div class="contact-card">
-    <img src="{{ '/assets/images/icon-email.svg' | relative_url }}" alt="" class="contact-icon">
-    <h2>Email</h2>
-    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-  </div>
-  <div class="contact-card">
-    <img src="{{ '/assets/images/icon-location.svg' | relative_url }}" alt="" class="contact-icon">
-    <h2>Location</h2>
-    <p>Hyderabad, Telangana, India</p>
-  </div>
-</div>
-
-## Social media
-
-Follow CalmDil on Instagram: [@{{ site.instagram_handle }}]({{ site.instagram_url }}).
+Instagram: [@{{ site.instagram_handle }}]({{ site.instagram_url }}).
 
 ## Appointment enquiries
 
-When contacting us, you may mention your preferred consultation time and whether you would like to enquire about a first consultation or follow-up. Please avoid sending highly sensitive medical information over public social media.
+All appointment enquiries are handled through WhatsApp. Please confirm availability, fees and consultation details before making plans.
 
-**Emergency note:** This website and its contact channels are not emergency services. If you or someone else may be in immediate danger, contact local emergency services or go to the nearest emergency department.
+Please do not send detailed medical records, identity documents or highly sensitive personal information through public social media.

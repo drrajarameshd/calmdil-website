@@ -1,76 +1,12 @@
 ---
 layout: default
-title: "A calm mind. A peaceful heart."
-description: "Explore psychiatric tele consultation and mental health support with CalmDil."
+title: A calm mind. A peaceful heart.
+description: CalmDil psychiatric tele consultation enquiries in Hyderabad.
 permalink: /
 ---
-
-<section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow">CALMDIL · HYDERABAD</p>
-    <h1>A calm mind.<br><span>A peaceful heart.</span></h1>
-    <p class="hero-lede">A thoughtful space to seek professional psychiatric consultation and support for your mental wellbeing.</p>
-    <div class="hero-actions">
-      <a class="button button-primary" href="{{ '/contact/' | relative_url }}">Request an appointment</a>
-      <a class="button button-secondary" href="{{ '/services/' | relative_url }}">Explore services</a>
-    </div>
-    <p class="hero-note">Online consultations · By appointment</p>
-  </div>
-  <div class="hero-art" role="img" aria-label="CalmDil smiling face and heart illustration with gentle aqua waves">
-    <img src="{{ '/assets/images/hero-calm.svg' | relative_url }}" alt="" />
-  </div>
-</section>
-
-<section class="trust-strip" aria-label="CalmDil approach">
-  <div><span class="mini-icon">♡</span><strong>Compassionate care</strong><small>Respectful, non-judgmental support</small></div>
-  <div><span class="mini-icon">◷</span><strong>Appointment-based</strong><small>Plan a time that works for you</small></div>
-  <div><span class="mini-icon">⌂</span><strong>Tele consultation</strong><small>Connect remotely from your space</small></div>
-</section>
-
-<section class="section section-soft">
-  <div class="section-heading">
-    <p class="eyebrow">HOW WE CAN HELP</p>
-    <h2>Support for your mental wellbeing</h2>
-    <p>Starting a conversation can be a meaningful first step. CalmDil aims to make seeking support feel approachable.</p>
-  </div>
-  <div class="card-grid">
-    <article class="service-card">
-      <img src="{{ '/assets/images/icon-consultation.svg' | relative_url }}" alt="" class="service-icon">
-      <h3>Psychiatric consultation</h3>
-      <p>Assessment and guidance for mental health concerns, based on an individual consultation.</p>
-    </article>
-    <article class="service-card">
-      <img src="{{ '/assets/images/icon-wellbeing.svg' | relative_url }}" alt="" class="service-icon">
-      <h3>Emotional wellbeing</h3>
-      <p>Support for concerns such as stress, anxiety, low mood and changes in everyday functioning.</p>
-    </article>
-    <article class="service-card">
-      <img src="{{ '/assets/images/icon-sleep.svg' | relative_url }}" alt="" class="service-icon">
-      <h3>Sleep and stress</h3>
-      <p>Discuss sleep difficulties, stress management and practical next steps for care.</p>
-    </article>
-    <article class="service-card">
-      <img src="{{ '/assets/images/icon-followup.svg' | relative_url }}" alt="" class="service-icon">
-      <h3>Follow-up care</h3>
-      <p>Review progress and discuss ongoing care as advised by your treating clinician.</p>
-    </article>
-  </div>
-  <div class="center-action"><a class="text-link" href="{{ '/services/' | relative_url }}">View consultation information <span aria-hidden="true">→</span></a></div>
-</section>
-
-<section class="section about-band">
-  <div class="about-mark"><img src="{{ '/assets/images/calmdil-logo.svg' | relative_url }}" alt="CalmDil logo"></div>
-  <div>
-    <p class="eyebrow">THE CALMDIL APPROACH</p>
-    <h2>Care begins with being heard.</h2>
-    <p>We believe mental healthcare should begin with empathy, clarity and respect. Use the contact details below to enquire about consultation availability and the process.</p>
-    <a class="button button-primary" href="{{ '/about/' | relative_url }}">About CalmDil</a>
-  </div>
-</section>
-
-<section class="section contact-cta">
-  <p class="eyebrow">TAKE THE FIRST STEP</p>
-  <h2>Whenever you're ready, reach out.</h2>
-  <p>For appointment enquiries, contact CalmDil by phone, WhatsApp or email.</p>
-  <a class="button button-coral" href="https://wa.me/{{ site.whatsapp_number }}?text=Hello%20CalmDil%2C%20I%20would%20like%20to%20enquire%20about%20a%20consultation." target="_blank" rel="noopener">Enquire on WhatsApp</a>
-</section>
+<section class="hero"><div class="container hero-grid"><div><p class="eyebrow">MENTAL HEALTHCARE · HYDERABAD</p><h1>Care that begins<br>with <em>understanding.</em></h1><p class="lead">A thoughtful space to discuss your mental health concerns and explore professional psychiatric consultation.</p><div class="actions"><a class="btn primary" href="https://wa.me/{{ site.whatsapp_number }}?text=Hello%20CalmDil%2C%20I%20would%20like%20to%20enquire%20about%20a%20consultation.">Enquire on WhatsApp</a><a class="btn outline" href="{{ '/consultation/' | relative_url }}">Explore consultation</a></div><div class="checks">✓ Compassionate &nbsp; ✓ Respectful &nbsp; ✓ Appointment-based</div></div><div class="hero-art"><img src="{{ '/assets/images/hero-calm.svg' | relative_url }}" alt="CalmDil smiling face, heart and aqua waves illustration"></div></div></section>
+<section class="values"><div class="container value-grid"><div><b>♡ Compassion first</b><small>Care with dignity and respect</small></div><div><b>⌁ Tele consultation</b><small>Enquire about remote care</small></div><div><b>✧ Clear next steps</b><small>Understand the process</small></div></div></section>
+<section class="section"><div class="container"><div class="section-title"><p class="eyebrow">AREAS YOU CAN DISCUSS</p><h2>Support for your mental wellbeing</h2><p>A consultation can help explore your concerns and what kind of care may be appropriate.</p></div><div class="cards"><article><img src="{{ '/assets/icons/anxiety.svg' | relative_url }}" alt=""><h3>Anxiety and stress</h3><p>Discuss persistent worry, stress and anxiety-related concerns.</p></article><article><img src="{{ '/assets/icons/mood.svg' | relative_url }}" alt=""><h3>Mood and emotional health</h3><p>Talk about low mood, emotional changes and daily functioning.</p></article><article><img src="{{ '/assets/icons/sleep.svg' | relative_url }}" alt=""><h3>Sleep concerns</h3><p>Explore sleep difficulties and related wellbeing concerns.</p></article><article><img src="{{ '/assets/icons/followup.svg' | relative_url }}" alt=""><h3>Review and follow-up</h3><p>Discuss review appointments where clinically appropriate.</p></article></div><p class="center"><a class="arrow" href="{{ '/consultation/' | relative_url }}">Learn about consultation →</a></p></div></section>
+<section class="soft"><div class="container split"><img src="{{ '/assets/images/about-placeholder.svg' | relative_url }}" alt="CalmDil brand illustration placeholder"><div><p class="eyebrow">THE CALMDIL APPROACH</p><h2>A space to be heard, without judgement.</h2><p>Seeking help can feel like a big step. CalmDil aims to make the first enquiry simpler, with clear information and a respectful approach to mental healthcare.</p><a class="arrow" href="{{ '/about/' | relative_url }}">Get to know CalmDil →</a></div></div></section>
+<section class="section"><div class="container"><div class="section-title"><p class="eyebrow">HOW TO GET STARTED</p><h2>Three simple steps</h2><p>All appointment enquiries are handled through WhatsApp. There is no online booking page.</p></div><div class="steps"><div><b>01</b><h3>Send an enquiry</h3><p>Message CalmDil with your general enquiry.</p></div><div><b>02</b><h3>Confirm details</h3><p>Ask about availability, consultation format and fees.</p></div><div><b>03</b><h3>Prepare to consult</h3><p>Receive instructions relevant to your appointment.</p></div></div><p class="center"><a class="btn primary" href="https://wa.me/{{ site.whatsapp_number }}">Start a WhatsApp enquiry</a></p></div></section>
+<section class="closing"><div class="container"><div><p class="eyebrow">WHEN YOU'RE READY</p><h2>Start with a conversation.</h2><p>Contact CalmDil for consultation enquiries and further information.</p></div><a class="btn primary" href="https://wa.me/{{ site.whatsapp_number }}">Message CalmDil</a></div></section>

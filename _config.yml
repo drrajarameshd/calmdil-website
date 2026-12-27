@@ -1,19 +1,18 @@
-title: "CalmDil"
-description: "Psychiatrist tele consultation and mental health support in Hyderabad."
-url: "https://calmdil.com"
+title: CalmDil
+description: Psychiatrist tele consultation and mental wellbeing support in Hyderabad.
+url: https://calmdil.com
 baseurl: ""
-email: "calmdil.mentalhealth@gmail.com"
+email: calmdil.mentalhealth@gmail.com
 phone_display: "+91 63098 58666"
 phone_tel: "+916309858666"
 whatsapp_number: "916309858666"
-instagram_handle: "calmdil.mentalhealth"
-instagram_url: "https://www.instagram.com/calmdil.mentalhealth/"
+instagram_handle: calmdil.mentalhealth
+instagram_url: https://www.instagram.com/calmdil.mentalhealth/
+location: Hyderabad, Telangana, India
+lang: en-IN
 markdown: kramdown
 permalink: pretty
-plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap
-  - jekyll-feed
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
 defaults:
   - scope:
       path: ""

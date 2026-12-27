@@ -1,20 +1,22 @@
 ---
 layout: page
-title: "About CalmDil"
-description: "Learn about the CalmDil approach to psychiatric tele consultation."
+title: About CalmDil
+heading: A compassionate approach to mental healthcare.
+intro: CalmDil is a mental healthcare brand based in Hyderabad, created to make it easier to enquire about psychiatric tele consultation.
 permalink: /about/
 ---
+## Our belief
 
-CalmDil is a mental healthcare brand based in Hyderabad, offering an approachable point of contact for psychiatric tele consultation enquiries.
+Mental health is an important part of overall wellbeing. Reaching out for support can take courage, and every person deserves to be treated with dignity, empathy and respect.
 
-## Our approach
+CalmDil aims to offer a clear, approachable first point of contact for people exploring psychiatric consultation.
 
-- **Compassion:** Every person deserves to be heard with dignity and without judgement.
-- **Clarity:** We aim to explain consultation steps and available options clearly.
-- **Continuity:** Follow-up and ongoing care can be discussed when clinically appropriate.
+## What guides us
 
-## Getting started
+<div class="principles"><div><strong>♡ Compassion</strong><p>Listening with empathy and without judgement.</p></div><div><strong>✧ Clarity</strong><p>Explaining the enquiry and consultation process in simple language.</p></div><div><strong>◎ Respect</strong><p>Recognising each person's experiences, needs and preferences.</p></div></div>
 
-Contact CalmDil to ask about appointment availability, consultation format, fees and any preparation needed before your appointment.
+## Our location
 
-**Please note:** The website provides general information and is not a substitute for an individual medical assessment or emergency care.
+CalmDil is based in **Hyderabad, Telangana, India**. Contact us to enquire about consultation availability and whether tele consultation is suitable for your needs.
+
+<a class="btn primary" href="https://wa.me/{{ site.whatsapp_number }}">Contact CalmDil on WhatsApp</a>
