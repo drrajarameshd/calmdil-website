@@ -9,9 +9,7 @@ $muted: #687D82;
 $line: #E2EFED;
 $paper: #F8FBFB;
 
-/* =========================
-   GLOBAL STYLES
-========================= */
+/* GLOBAL */
 
 * {
     box-sizing: border-box;
@@ -68,9 +66,7 @@ img {
     margin: 0 auto;
 }
 
-/* =========================
-   ACCESSIBILITY
-========================= */
+/* ACCESSIBILITY */
 
 .skip-link {
     position: absolute;
@@ -83,15 +79,12 @@ img {
     top: 10px;
     background: white;
     color: $dark;
-    padding: 10px 16px;
+    padding: 10px;
     z-index: 9999;
-    border: 2px solid $teal;
     border-radius: 8px;
 }
 
-/* =========================
-   HEADER AND NAVIGATION
-========================= */
+/* HEADER */
 
 .site-header {
     position: sticky;
@@ -105,7 +98,7 @@ img {
 
 .header-inner {
     width: min(1220px, calc(100% - 40px));
-    min-height: 80px;
+    min-height: 76px;
     margin: 0 auto;
     display: flex;
     align-items: center;
@@ -113,25 +106,25 @@ img {
     gap: 20px;
 }
 
-/* CalmDil responsive logo */
+/* SQUARE CALMDIL LOGO */
 
 .brand {
     display: flex;
     align-items: center;
-    flex: 0 1 auto;
+    flex: 0 0 auto;
     min-width: 0;
     text-decoration: none;
 }
 
 .brand img {
     display: block;
-    width: clamp(110px, 15vw, 175px);
+    width: 65px;
+    height: 65px;
     max-width: 100%;
-    height: auto;
     object-fit: contain;
 }
 
-/* Desktop navigation */
+/* DESKTOP NAVIGATION */
 
 .site-nav {
     display: flex;
@@ -159,7 +152,6 @@ img {
     color: white;
     padding: .7rem 1rem;
     border-radius: 30px;
-    transition: background .2s ease;
 }
 
 .site-nav .nav-cta:hover {
@@ -167,7 +159,7 @@ img {
     color: white;
 }
 
-/* Hamburger menu */
+/* HAMBURGER BUTTON */
 
 .menu-toggle {
     display: none;
@@ -185,18 +177,9 @@ img {
     height: 2px;
     background: $teal;
     margin: 4px;
-    transition: transform .2s ease;
 }
 
-.menu-toggle:focus-visible,
-.site-nav a:focus-visible {
-    outline: 2px solid $aqua;
-    outline-offset: 4px;
-}
-
-/* =========================
-   HERO SECTION
-========================= */
+/* HERO */
 
 .hero {
     padding: 4.3rem 0 3.4rem;
@@ -280,9 +263,7 @@ img {
     display: block;
 }
 
-/* =========================
-   VALUES SECTION
-========================= */
+/* VALUES */
 
 .values {
     padding: 0 0 3rem;
@@ -311,9 +292,7 @@ img {
     color: $muted;
 }
 
-/* =========================
-   GENERAL SECTIONS
-========================= */
+/* SECTIONS */
 
 .section {
     padding: 4.7rem 0;
@@ -325,9 +304,7 @@ img {
     margin: 0 auto 2.4rem;
 }
 
-/* =========================
-   CARDS
-========================= */
+/* CARDS */
 
 .cards {
     display: grid;
@@ -364,9 +341,7 @@ img {
     text-decoration: none;
 }
 
-/* =========================
-   SOFT BACKGROUND
-========================= */
+/* SOFT SECTION */
 
 .soft {
     background: $paper;
@@ -386,9 +361,7 @@ img {
     display: block;
 }
 
-/* =========================
-   CONSULTATION STEPS
-========================= */
+/* STEPS */
 
 .steps {
     display: grid;
@@ -412,9 +385,7 @@ img {
     color: $muted;
 }
 
-/* =========================
-   CLOSING SECTION
-========================= */
+/* CLOSING */
 
 .closing {
     padding: 3.2rem 0;
@@ -433,9 +404,7 @@ img {
     margin: 0;
 }
 
-/* =========================
-   PAGE HERO
-========================= */
+/* PAGE HERO */
 
 .page-hero {
     padding: 4rem 0 3.2rem;
@@ -452,9 +421,7 @@ img {
     font-size: 1.1rem;
 }
 
-/* =========================
-   CONTENT AND PROSE
-========================= */
+/* PROSE */
 
 .prose {
     max-width: 920px;
@@ -472,9 +439,7 @@ img {
     color: #52676c;
 }
 
-/* =========================
-   PRINCIPLES AND TOPICS
-========================= */
+/* PRINCIPLES, TOPICS AND CONTACT */
 
 .principles,
 .topic-grid,
@@ -532,9 +497,7 @@ img {
     overflow-wrap: anywhere;
 }
 
-/* =========================
-   NOTICE
-========================= */
+/* NOTICE */
 
 .notice {
     padding: 1rem 1.2rem;
@@ -544,9 +507,7 @@ img {
     margin: 2rem 0;
 }
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 .site-footer {
     background: #123f44;
@@ -618,9 +579,7 @@ img {
     font-size: .75rem;
 }
 
-/* =========================
-   FLOATING WHATSAPP BUTTON
-========================= */
+/* FLOATING WHATSAPP */
 
 .floating-wa {
     position: fixed;
@@ -636,21 +595,18 @@ img {
     box-shadow: 0 8px 25px #123f4430;
 }
 
-/* =========================
-   TABLET RESPONSIVENESS
-========================= */
+/* TABLET */
 
 @media (max-width: 900px) {
 
-    /* Header */
-
     .header-inner {
-        min-height: 72px;
+        min-height: 68px;
         gap: 12px;
     }
 
     .brand img {
-        width: clamp(120px, 22vw, 155px);
+        width: 56px;
+        height: 56px;
     }
 
     .menu-toggle {
@@ -686,8 +642,6 @@ img {
         padding: .75rem 1rem;
     }
 
-    /* Hero */
-
     .hero-grid {
         grid-template-columns: 1fr;
     }
@@ -697,22 +651,16 @@ img {
         margin: auto;
     }
 
-    /* Cards */
-
     .cards {
         grid-template-columns: repeat(2, 1fr);
     }
-
-    /* Footer */
 
     .footer-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* =========================
-   MOBILE RESPONSIVENESS
-========================= */
+/* MOBILE */
 
 @media (max-width: 600px) {
 
@@ -721,24 +669,15 @@ img {
         width: calc(100% - 30px);
     }
 
-    /* Mobile header */
-
     .header-inner {
-        min-height: 68px;
+        min-height: 62px;
         gap: 8px;
     }
 
-    .brand {
-        flex: 0 1 auto;
-        min-width: 0;
-    }
-
     .brand img {
-        width: clamp(110px, 35vw, 140px);
-        height: auto;
+        width: 52px;
+        height: 52px;
     }
-
-    /* Hero */
 
     .hero {
         padding: 3rem 0;
@@ -748,13 +687,9 @@ img {
         font-size: 2.75rem;
     }
 
-    /* Values */
-
     .values {
         padding-bottom: 1rem;
     }
-
-    /* Single column layouts */
 
     .value-grid,
     .cards,
@@ -765,8 +700,6 @@ img {
     .contact-grid {
         grid-template-columns: 1fr;
     }
-
-    /* Sections */
 
     .section,
     .soft {
@@ -786,8 +719,6 @@ img {
         padding-top: 2.3rem;
     }
 
-    /* Footer */
-
     .footer-grid {
         grid-template-columns: 1fr;
     }
@@ -803,9 +734,7 @@ img {
     }
 }
 
-/* =========================
-   EXTRA SMALL PHONES
-========================= */
+/* EXTRA SMALL PHONES */
 
 @media (max-width: 360px) {
 
@@ -814,7 +743,8 @@ img {
     }
 
     .brand img {
-        width: 105px;
+        width: 46px;
+        height: 46px;
     }
 
     .menu-toggle {
@@ -831,9 +761,7 @@ img {
     }
 }
 
-/* =========================
-   REDUCED MOTION
-========================= */
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
 
