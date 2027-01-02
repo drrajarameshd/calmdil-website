@@ -27,4 +27,4 @@ No. This website and WhatsApp contact are not emergency services. If you or some
 
 ## How can I contact CalmDil?
 
-Call or WhatsApp **+91 63098 58666**, or email **calmdil.mentalhealth@gmail.com**.
+Call or WhatsApp **+91 63098 58666**, or email **support@calmdil.com**.
